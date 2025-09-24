@@ -16,7 +16,7 @@ TEST_CASE("Jogo indefinido com matriz vazia", "[indefinido]") {
     REQUIRE(VerificaVelha(jogo) == -1);
 }
 
-TEST_CASE("Jogo indefinido com matriz nao vazia", "[indefinido]") {
+TEST_CASE("Jogo indefinido com matriz incompleta", "[indefinido]") {
     int jogo[3][3] = {
         {1, 0, 0},
         {0, 2, 0},
@@ -77,7 +77,7 @@ TEST_CASE("Jogo empatado", "[empate]") {
     REQUIRE(VerificaVelha(jogo_empate) == 0);
 }
 
-TEST_CASE("Jogo indefinido com matriz completa (velha)", "[indefinido]") {
+TEST_CASE("Jogo indefinido com matriz completa (velha)", "[empate]") {
     // Matriz completamente preenchida, mas com vencedor.
     int jogo_velha[3][3] = {
         {1, 2, 1},
@@ -85,4 +85,23 @@ TEST_CASE("Jogo indefinido com matriz completa (velha)", "[indefinido]") {
         {2, 1, 2}
     };
     REQUIRE(VerificaVelha(jogo_velha) == 0);
+}
+
+TEST_CASE("Jogos impossiveis", "[impossivel]") {
+    // Cenarios de teste para jogos impossiveis
+    int jogos_impossiveis[][3][3] = {
+        // Contagem de jogadas incorreta (diferenca > 1)
+        { {1, 1, 1}, {1, 1, 0}, {0, 0, 0} },  // 5 X's e 0 O's
+        { {2, 2, 2}, {2, 2, 0}, {0, 0, 0} },  // 5 O's e 0 X's
+
+        // Vencedor com contagem de pecas igual (deveria ter parado antes)
+        { {1, 1, 1}, {2, 2, 0}, {2, 0, 0} },  // Vitoria de X com 3 X's e 3 O's
+
+        // Vitoria simultanea (completa duas linhas ao mesmo tempo)
+        { {1, 1, 1}, {2, 1, 2}, {1, 2, 0} }
+    };
+
+    for (const auto & jogo : jogos_impossiveis) {
+        REQUIRE(VerificaVelha(jogo) == -2);
+    }
 }
