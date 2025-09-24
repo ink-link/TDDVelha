@@ -24,3 +24,24 @@ TEST_CASE("Jogo indefinido com matriz nao vazia", "[indefinido]") {
     };
     REQUIRE(VerificaVelha(jogo) == 0);
 }
+
+TEST_CASE("Todas as vitorias de X", "[vitoria]") {
+    // Vetor de matrizes para todas as condicoes de vitoria de X
+    int vitorias_X[][3][3] = {
+        // Linhas
+        { {1, 1, 1}, {0, 0, 2}, {0, 2, 0} },
+        { {2, 2, 0}, {1, 1, 1}, {0, 0, 0} },
+        { {0, 0, 0}, {0, 2, 2}, {1, 1, 1} },
+        // Colunas
+        { {1, 0, 0}, {1, 0, 2}, {1, 0, 2} },
+        { {2, 1, 2}, {0, 1, 0}, {0, 1, 0} },
+        { {0, 0, 1}, {2, 2, 1}, {0, 0, 1} },
+        // Diagonais
+        { {1, 2, 0}, {0, 1, 0}, {2, 0, 1} },
+        { {0, 0, 1}, {0, 1, 2}, {1, 2, 0} }
+    };
+
+    for (const auto & velha : vitorias_X) {
+        REQUIRE(VerificaVelha(velha) == 1);
+    }
+}
