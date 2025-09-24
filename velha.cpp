@@ -15,47 +15,47 @@
  */ 
 
 int VerificaVelha(const int velha[3][3]) {
-    // Vitorias de X
-    // Verifica as linhas
+    // Flags dos vencedores (X e O)
+    bool x_venceu = false;
+    bool o_venceu = false;
+    
+    // Logica para vitorias de X (valor 1)
     for (int i = 0; i < 3; ++i) {
-        if (velha[i][0] == 1 && velha[i][1] == 1 && velha[i][2] == 1) {
-            return 1;
-        }
+        if (velha[i][0] == 1 &&
+            velha[i][1] == 1 &&
+            velha[i][2] == 1) x_venceu = true;
+        if (velha[0][i] == 1 &&
+            velha[1][i] == 1 &&
+            velha[2][i] == 1) x_venceu = true;
     }
-    // Verifica as colunas
-    for (int j = 0; j < 3; ++j) {
-        if (velha[0][j] == 1 && velha[1][j] == 1 && velha[2][j] == 1) {
-            return 1;
-        }
-    }
-    // Verifica a diagonal principal
-    if (velha[0][0] == 1 && velha[1][1] == 1 && velha[2][2] == 1) {
-        return 1;
-    }
-    // Verifica a diagonal secundaria
-    if (velha[0][2] == 1 && velha[1][1] == 1 && velha[2][0] == 1) {
-        return 1;
-    }
+    if (velha[0][0] == 1 &&
+        velha[1][1] == 1 &&
+        velha[2][2] == 1) x_venceu = true;
+    if (velha[0][2] == 1 &&
+        velha[1][1] == 1 &&
+        velha[2][0] == 1) x_venceu = true;
 
-    // Vitorias de O
-    // Verifica as linhas
+    // Logica para vitorias de O (valor 2)
     for (int i = 0; i < 3; ++i) {
-        if (velha[i][0] == 2 && velha[i][1] == 2 && velha[i][2] == 2) {
-            return 2;
-        }
+        if (velha[i][0] == 2 &&
+            velha[i][1] == 2 &&
+            velha[i][2] == 2) o_venceu = true;
+        if (velha[0][i] == 2 &&
+            velha[1][i] == 2 &&
+            velha[2][i] == 2) o_venceu = true;
     }
-    // Verifica as colunas
-    for (int j = 0; j < 3; ++j) {
-        if (velha[0][j] == 2 && velha[1][j] == 2 && velha[2][j] == 2) {
-            return 2;
-        }
+    if (velha[0][0] == 2 &&
+        velha[1][1] == 2 &&
+        velha[2][2] == 2) o_venceu = true;
+    if (velha[0][2] == 2 &&
+        velha[1][1] == 2 &&
+        velha[2][0] == 2) o_venceu = true;
+
+    // Retorna o vencedor se houver
+    if (x_venceu) {
+        return 1;
     }
-    // Verifica a diagonal principal
-    if (velha[0][0] == 2 && velha[1][1] == 2 && velha[2][2] == 2) {
-        return 2;
-    }
-    // Verifica a diagonal secundaria
-    if (velha[0][2] == 2 && velha[1][1] == 2 && velha[2][0] == 2) {
+    if (o_venceu) {
         return 2;
     }
 
