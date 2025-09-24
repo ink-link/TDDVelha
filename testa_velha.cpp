@@ -66,3 +66,13 @@ TEST_CASE("Todas as vitorias de O", "[vitoria]") {
         REQUIRE(VerificaVelha(velha) == 2);
     }
 }
+
+TEST_CASE("Jogo empatado", "[empate]") {
+    // Matriz completamente preenchida, sem vencedor.
+    int jogo_empate[3][3] = {
+        {1, 2, 1},
+        {1, 2, 2},
+        {2, 1, 1}
+    };
+    REQUIRE(VerificaVelha(jogo_empate) == 0);
+}
