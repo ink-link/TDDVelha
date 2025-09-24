@@ -15,28 +15,49 @@
  */ 
 
 int VerificaVelha(const int velha[3][3]) {
+    // Vitorias de X
     // Verifica as linhas
     for (int i = 0; i < 3; ++i) {
         if (velha[i][0] == 1 && velha[i][1] == 1 && velha[i][2] == 1) {
             return 1;
         }
     }
-
     // Verifica as colunas
     for (int j = 0; j < 3; ++j) {
         if (velha[0][j] == 1 && velha[1][j] == 1 && velha[2][j] == 1) {
             return 1;
         }
     }
-
     // Verifica a diagonal principal
     if (velha[0][0] == 1 && velha[1][1] == 1 && velha[2][2] == 1) {
         return 1;
     }
-
     // Verifica a diagonal secundaria
     if (velha[0][2] == 1 && velha[1][1] == 1 && velha[2][0] == 1) {
         return 1;
     }
+
+    // Vitorias de O
+    // Verifica as linhas
+    for (int i = 0; i < 3; ++i) {
+        if (velha[i][0] == 2 && velha[i][1] == 2 && velha[i][2] == 2) {
+            return 2;
+        }
+    }
+    // Verifica as colunas
+    for (int j = 0; j < 3; ++j) {
+        if (velha[0][j] == 2 && velha[1][j] == 2 && velha[2][j] == 2) {
+            return 2;
+        }
+    }
+    // Verifica a diagonal principal
+    if (velha[0][0] == 2 && velha[1][1] == 2 && velha[2][2] == 2) {
+        return 2;
+    }
+    // Verifica a diagonal secundaria
+    if (velha[0][2] == 2 && velha[1][1] == 2 && velha[2][0] == 2) {
+        return 2;
+    }
+
     return -1;  // Retorno padrao (Jogo Indefinido)
 }
