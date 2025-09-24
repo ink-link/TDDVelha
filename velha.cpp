@@ -15,18 +15,28 @@
  */ 
 
 int VerificaVelha(const int velha[3][3]) {
-    // Verificacao de jogo indefinido (matriz vazia).
-    bool matriz_vazia = true;
+    // Verifica as linhas
     for (int i = 0; i < 3; ++i) {
-        for (int j = 0; j < 3; ++j) {
-            if (velha[i][j] != 0) {
-                matriz_vazia = false;
-                break;
-            }
+        if (velha[i][0] == 1 && velha[i][1] == 1 && velha[i][2] == 1) {
+            return 1;
         }
     }
-    if (matriz_vazia) {
-        return -1;
+
+    // Verifica as colunas
+    for (int j = 0; j < 3; ++j) {
+        if (velha[0][j] == 1 && velha[1][j] == 1 && velha[2][j] == 1) {
+            return 1;
+        }
     }
-    return 0;
+
+    // Verifica a diagonal principal
+    if (velha[0][0] == 1 && velha[1][1] == 1 && velha[2][2] == 1) {
+        return 1;
+    }
+
+    // Verifica a diagonal secundaria
+    if (velha[0][2] == 1 && velha[1][1] == 1 && velha[2][0] == 1) {
+        return 1;
+    }
+    return -1;  // Retorno padrao (Jogo Indefinido)
 }

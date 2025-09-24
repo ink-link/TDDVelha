@@ -22,7 +22,7 @@ TEST_CASE("Jogo indefinido com matriz nao vazia", "[indefinido]") {
         {0, 2, 0},
         {0, 0, 0}
     };
-    REQUIRE(VerificaVelha(jogo) == 0);
+    REQUIRE(VerificaVelha(jogo) == -1);
 }
 
 TEST_CASE("Todas as vitorias de X", "[vitoria]") {
