@@ -45,3 +45,24 @@ TEST_CASE("Todas as vitorias de X", "[vitoria]") {
         REQUIRE(VerificaVelha(velha) == 1);
     }
 }
+
+TEST_CASE("Todas as vitorias de O", "[vitoria]") {
+    // Vetor de matrizes para todas as condicoes de vitoria de O
+    int vitorias_O[][3][3] = {
+        // Linhas
+        { {2, 2, 2}, {0, 0, 1}, {1, 1, 0} },
+        { {0, 1, 0}, {2, 2, 2}, {1, 1, 0} },
+        { {0, 1, 1}, {1, 0, 0}, {2, 2, 2} },
+        // Colunas
+        { {2, 1, 0}, {2, 0, 1}, {2, 1, 0} },
+        { {1, 2, 0}, {0, 2, 0}, {1, 2, 1} },
+        { {0, 1, 2}, {1, 0, 2}, {0, 1, 2} },
+        // Diagonais
+        { {2, 1, 0}, {1, 2, 1}, {0, 0, 2} },
+        { {0, 1, 2}, {1, 2, 1}, {2, 0, 0} }
+    };
+
+    for (const auto & velha : vitorias_O) {
+        REQUIRE(VerificaVelha(velha) == 2);
+    }
+}
