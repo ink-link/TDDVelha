@@ -59,5 +59,19 @@ int VerificaVelha(const int velha[3][3]) {
         return 2;
     }
 
+    // Logica para jogo empatado
+    int posicoes_preenchidas = 0;
+    for (int i = 0; i < 3; ++i) {
+        for (int j = 0; j < 3; ++j) {
+            if (velha[i][j] != 0) {
+                posicoes_preenchidas++;
+            }
+        }
+    }
+
+    if (posicoes_preenchidas == 9) {
+        return 0; // Empate
+    }
+
     return -1;  // Retorno padrao (Jogo Indefinido)
 }
