@@ -1,0 +1,18 @@
+0000000000000000000000000000000000000000 49363a484542ecb78a24d0997ee8bd02c84efe27 ink-link <ink.link2017@gmail.com> 1758560992 +0000	commit (initial): Setup inicial
+49363a484542ecb78a24d0997ee8bd02c84efe27 0000000000000000000000000000000000000000 ink-link <ink.link2017@gmail.com> 1758561237 +0000	Branch: renamed refs/heads/master to refs/heads/main
+0000000000000000000000000000000000000000 49363a484542ecb78a24d0997ee8bd02c84efe27 ink-link <ink.link2017@gmail.com> 1758561237 +0000	Branch: renamed refs/heads/master to refs/heads/main
+49363a484542ecb78a24d0997ee8bd02c84efe27 0ff4fb973bd4f44bb9be9f138c160ccd2c9ef807 ink-link <ink.link2017@gmail.com> 1758591603 +0000	commit: Implementacao da logica para deteccao de vitoria do X na terceira coluna
+0ff4fb973bd4f44bb9be9f138c160ccd2c9ef807 721221f03ceb8e71fc98348181a3664b9c98a206 ink-link <ink.link2017@gmail.com> 1758591716 +0000	commit: Implementacao da logica para deteccao de jogo indefinido por matriz vazia
+721221f03ceb8e71fc98348181a3664b9c98a206 85c2011585f5fb2667bdf7a77e7637eedcda0519 ink-link <ink.link2017@gmail.com> 1758593061 +0000	commit: Implementacao da logica para todas as condicoes de vitoria de X
+85c2011585f5fb2667bdf7a77e7637eedcda0519 7a533914a8381b013331af2467a9e881a888c083 ink-link <ink.link2017@gmail.com> 1758593871 +0000	commit: Implementacao e refatoracao da logica para todas as condicoes de vitoria de O
+7a533914a8381b013331af2467a9e881a888c083 dd90c412a3c14dee2f52b4c94c35fdca9e099765 ink-link <ink.link2017@gmail.com> 1758594445 +0000	commit: Implementacao da logica para jogo empatado
+dd90c412a3c14dee2f52b4c94c35fdca9e099765 a7b71282f4fe07b6b507a8903f38b296eae0cb46 ink-link <ink.link2017@gmail.com> 1758594566 +0000	commit: Adicao do caso de teste de jogo empatado (passado)
+a7b71282f4fe07b6b507a8903f38b296eae0cb46 1565875210ad2381cee17f3b70fa60036733ce54 ink-link <ink.link2017@gmail.com> 1758595867 +0000	commit (amend): Adicao do caso de teste de jogo indefinido (passado)
+1565875210ad2381cee17f3b70fa60036733ce54 b8b1ca9a475ba401b23d9c48b7d79af0c2bbdb6f ink-link <ink.link2017@gmail.com> 1758596014 +0000	commit (amend): Adicao do caso de teste de jogo indefinido com matriz incompleta (passado)
+b8b1ca9a475ba401b23d9c48b7d79af0c2bbdb6f cf9dbb4b4399b85fe08f7296177f8a7021abcece ink-link <ink.link2017@gmail.com> 1758596121 +0000	commit: Ajuste no Makefile
+cf9dbb4b4399b85fe08f7296177f8a7021abcece 89614a526d0e3cd45ca99c23cb92480b7de3ee31 ink-link <ink.link2017@gmail.com> 1758637072 +0000	commit: Correcao da logica dos testes de condicao de vitoria
+89614a526d0e3cd45ca99c23cb92480b7de3ee31 87e3b7c9e1e3c3b9ebcae297f584f196dfce54b3 ink-link <ink.link2017@gmail.com> 1758652190 +0000	commit: Refatoracao de testes de caso de vitoria, adicao de testes e implementacao da logica de deteccao de jogos impossiveis
+87e3b7c9e1e3c3b9ebcae297f584f196dfce54b3 79ca5f714403d94d01cc06faccaea63b72b3080b ink-link <ink.link2017@gmail.com> 1758652798 +0000	commit: Ajuste no teste de jogos impossiveis
+79ca5f714403d94d01cc06faccaea63b72b3080b 08c6c46266f8ced6982a4530eba12db7ae6894ca ink-link <ink.link2017@gmail.com> 1758659373 +0000	commit: Ajustes no codigo de acordo com o diagnostico do cpplint
+08c6c46266f8ced6982a4530eba12db7ae6894ca 82a0e318b772e5468c83afda0cda389c6eda7aef ink-link <ink.link2017@gmail.com> 1758660567 +0000	commit: Ajuste ao Makefile para nao rodar no catch_amalgamated
+82a0e318b772e5468c83afda0cda389c6eda7aef 7864c44aa1e972fc99809112cd4c39bf49e74ef6 ink-link <ink.link2017@gmail.com> 1758668182 +0000	commit: Ajustes no codigo de acordo com o diagnostico do cpplint, ajustes no Makefile e versao Final

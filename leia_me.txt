@@ -1,0 +1,41 @@
+﻿### IMPORTANTE
+
+Este trabalho se trata de uma segunda versao de meu projeto. Cometi um equivoco no processo de 
+desenvolvimento original: fiz o commit dos testes apenas quando ja estavam sendo passados pelo 
+codigo da implementacao, entao eu commitava os testes com a implementacao e entao a refatoracao,
+o que vai contra o que foi dito em aula no dia 24/09/2025. Portanto, fiz esta nova tentativa com o 
+intuito de corretamente seguir a ordem de desenvolvimento orientado a testes destacada pelo professor.
+
+Dentro deste arquivo esta minha implementacao original, com a pasta git e os logs de commit originais
+(tudo em "TDD_velha (antigo)").
+
+
+### Projeto de Verificação de Jogo da Velha (Trabalho 1)
+
+Este projeto implementa e testa uma função em C++ para verificar o estado 
+de um tabuleiro de jogo da velha, utilizando a metodologia de desenvolvimento 
+orientado a testes (TDD).
+
+
+### Como Compilar e Executar
+
+Abra o terminal na raiz do projeto e execute o comando make test.
+Isso irá compilar os arquivos velha.cpp e testa_velha.cpp, e rodar os testes automáticos.
+
+Para verificar o estilo de acordo com o cpplint, basta usar o make cpplint no terminal:
+
+
+### Observações
+
+Apesar das tentativas de configuração do Makefile para o gcov, a ferramenta não gerou os arquivos de 
+cobertura adequadamente, retornando um erro de "não foi possível abrir". Acredito que o problema 
+possa estar relacionado a um comportamento específico do gcov com o Makefile ou à forma como os arquivos 
+de dados são gerados em ambientes de compilação automáticos.
+
+Os erros indicados pelo cppcheck se concentram no arquivo catch_amalgamated.hpp e no
+catch_amalgamated.cpp, nao modifiquei ele para corrigi-los pois nao e de minha implementacao.
+
+O valgrind retorna um erro que aparentemente e interno da ferramenta, e nao descobri como corrigi-lo.
+Este e o erro:
+"valgrind: the 'impossible' happened: IA-64 cache detected?!"
+Dessa forma, ele nao foi executado corretamente.
