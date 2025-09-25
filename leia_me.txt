@@ -2,7 +2,7 @@
 
 Este trabalho se trata de uma segunda versao de meu projeto. Cometi um equivoco no processo de 
 desenvolvimento original: fiz o commit dos testes apenas quando ja estavam sendo passados pelo 
-codigo da implementacao, entao eu commitava os testes com a implementacao e entao a refatoracao,
+codigo da implementacao, entao eu commitava os testes juntos da implementacao e depois a refatoracao,
 o que vai contra o que foi dito em aula no dia 24/09/2025. Portanto, fiz esta nova tentativa com o 
 intuito de corretamente seguir a ordem de desenvolvimento orientado a testes destacada pelo professor.
 
