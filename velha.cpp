@@ -15,6 +15,20 @@
  */ 
 
 int VerificaVelha(const int velha[3][3]) {
+    int num_x = 0;
+    int num_o = 0;
+
+    // Conta o numero de X's e O's
+    for (int i = 0; i < 3; ++i) {
+        for (int j = 0; j < 3; ++j) {
+            if (velha[i][j] == 1) {
+                num_x++;
+            } else if (velha[i][j] == 2) {
+                num_o++;
+            }
+        }
+    }
+
     // Flags dos vencedores (X e O)
     bool x_venceu = false;
     bool o_venceu = false;
@@ -50,6 +64,17 @@ int VerificaVelha(const int velha[3][3]) {
     if (velha[0][2] == 2 &&
         velha[1][1] == 2 &&
         velha[2][0] == 2) o_venceu = true;
+
+    // Verifica as condicoes de jogo impossivel
+    if (x_venceu && o_venceu) {
+        return -2;
+    }
+    if (num_x > num_o + 1 || num_o > num_x) {
+        return -2;
+    }
+    if ((x_venceu && num_x == num_o) || (o_venceu && num_x > num_o)) {
+        return -2;
+    }
 
     // Retorna o vencedor se houver
     if (x_venceu) {
